@@ -5,8 +5,8 @@
 	{
 		"ControlName"								"ContinuousProgressBar"
 		"fieldName"									"ChargeMeter"
-		"xpos"										"75"
-		"ypos"										"58"
+		"xpos"										"129"
+		"ypos"										"35"
 		"zpos"										"3"
 		"wide"										"48"
 		"tall"										"5"
@@ -17,8 +17,8 @@
 	{
 		"ControlName"	"ImagePanel"
 		"fieldName"		"ItemEffectMeterBG"
-		"xpos"					"74.5"
-		"ypos"					"57"
+		"xpos"					"128"
+		"ypos"					"34"
 		"zpos"					"1"
 		"wide"					"50"
 		"tall"			"7"
